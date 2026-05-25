@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery Project</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- Header -->
+        <header class="gallery-header">
+            <h1>Creative Image Gallery</h1>
+            <p>
+                A simple responsive image gallery project built using HTML, CSS and JavaScript.
+            </p>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search images or categories..."
+            />
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="travel">Travel</button>
+            <button class="filter-btn" data-category="technology">Technology</button>
+            <button class="filter-btn" data-category="food">Food</button>
+            <button class="filter-btn" data-category="architecture">Architecture</button>
+            <button class="filter-btn" data-category="animals">Animals</button>
+            <button class="filter-btn" data-category="cars">Cars</button>
+
+        </div>
+
+        <!-- Image Counter -->
+        <div class="image-counter">
+            Showing <span id="imageCount">16</span> images
+        </div>
+
+        <!-- No Results -->
+        <div class="no-results" id="noResults">
+            No images found.
+        </div>
+
+        <!-- Gallery -->
+        <div class="gallery-grid" id="galleryGrid">
+
+            <!-- Nature -->
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Nature">
+                <div class="overlay-text">Nature View</div>
+            </div>
+
+            <div class="gallery-item tall" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop" alt="Forest">
+                <div class="overlay-text">Forest</div>
+            </div>
+
+            <!-- Travel -->
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" alt="Beach">
+                <div class="overlay-text">Travel Beach</div>
+            </div>
+
+            <div class="gallery-item wide" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1200&auto=format&fit=crop" alt="Road">
+                <div class="overlay-text">Road Trip</div>
+            </div>
+
+            <!-- Technology -->
+            <div class="gallery-item" data-category="technology">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Laptop">
+                <div class="overlay-text">Technology</div>
+            </div>
+
+            <div class="gallery-item tall" data-category="technology">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Coding">
+                <div class="overlay-text">Coding Setup</div>
+            </div>
+
+            <!-- Food -->
+            <div class="gallery-item" data-category="food">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop" alt="Food">
+                <div class="overlay-text">Food Plate</div>
+            </div>
+
+            <div class="gallery-item" data-category="food">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop" alt="Dessert">
+                <div class="overlay-text">Dessert</div>
+            </div>
+
+            <!-- Architecture -->
+            <div class="gallery-item tall" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1200&auto=format&fit=crop" alt="Building">
+                <div class="overlay-text">Modern Building</div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop" alt="Architecture">
+                <div class="overlay-text">Architecture</div>
+            </div>
+
+            <!-- Animals -->
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop" alt="Dog">
+                <div class="overlay-text">Cute Dog</div>
+            </div>
+
+            <div class="gallery-item tall" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?q=80&w=1200&auto=format&fit=crop" alt="Fox">
+                <div class="overlay-text">Wild Fox</div>
+            </div>
+
+            <!-- Cars -->
+            <div class="gallery-item wide" data-category="cars">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop" alt="Car">
+                <div class="overlay-text">Sports Car</div>
+            </div>
+
+            <div class="gallery-item" data-category="cars">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" alt="Luxury Car">
+                <div class="overlay-text">Luxury Car</div>
+            </div>
+
+            <!-- Extra -->
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Mountain">
+                <div class="overlay-text">Mountains</div>
+            </div>
+
+            <div class="gallery-item" data-category="food">
+                <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?q=80&w=1200&auto=format&fit=crop" alt="Breakfast">
+                <div class="overlay-text">Breakfast</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <button class="lightbox-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <img class="lightbox-image" id="lightboxImage" src="" alt="">
+
+        <button class="lightbox-btn next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <!-- Back To Top -->
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

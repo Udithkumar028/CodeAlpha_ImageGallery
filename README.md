@@ -35,7 +35,7 @@ This project was created to improve frontend development skills and practice Jav
 
 ## Live Demo
 
-Add your Netlify link here
+https://udith-image-gallery.netlify.app/
 
 ## Author
 
